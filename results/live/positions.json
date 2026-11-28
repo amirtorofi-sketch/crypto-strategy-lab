@@ -326037,12 +326037,12 @@
     "take_profit": 3639.1434154725457,
     "size_usdt": 10.0,
     "session": "London-NY Overlap",
-    "status": "open",
-    "exit_time": null,
-    "exit_price": null,
-    "pnl_usdt": null,
-    "pnl_pct": null,
-    "duration_minutes": null,
+    "status": "loss",
+    "exit_time": "2026-11-28T23:45:56.374873+00:00",
+    "exit_price": 3651.8877723018304,
+    "pnl_usdt": -0.0274,
+    "pnl_pct": -0.2742,
+    "duration_minutes": 600.0,
     "reason": "جمع‌آوری نقدینگی بالای های + برگشت"
   },
   {
