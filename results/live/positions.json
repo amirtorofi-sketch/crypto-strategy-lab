@@ -327633,12 +327633,12 @@
     "take_profit": 551.905,
     "size_usdt": 10.0,
     "session": "Off-hours",
-    "status": "open",
-    "exit_time": null,
-    "exit_price": null,
-    "pnl_usdt": null,
-    "pnl_pct": null,
-    "duration_minutes": null,
+    "status": "win",
+    "exit_time": "2026-11-28T22:45:57.935267+00:00",
+    "exit_price": 551.905,
+    "pnl_usdt": 0.0199,
+    "pnl_pct": 0.1989,
+    "duration_minutes": 29.9,
     "reason": "خرید از کف رنج"
   },
   {
@@ -327654,12 +327654,12 @@
     "take_profit": 549.2398051849199,
     "size_usdt": 10.0,
     "session": "Off-hours",
-    "status": "open",
-    "exit_time": null,
-    "exit_price": null,
-    "pnl_usdt": null,
-    "pnl_pct": null,
-    "duration_minutes": null,
+    "status": "loss",
+    "exit_time": "2026-11-28T22:45:57.935290+00:00",
+    "exit_price": 552.6320233778097,
+    "pnl_usdt": -0.0224,
+    "pnl_pct": -0.2235,
+    "duration_minutes": 14.8,
     "reason": "ورود در FVG نزولی"
   }
 ]
