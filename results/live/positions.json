@@ -328123,5 +328123,26 @@
     "pnl_pct": -0.1392,
     "duration_minutes": 14.8,
     "reason": "ورود از نیمه پایینی ایمبالانس صعودی"
+  },
+  {
+    "id": "range_fade_extremes__SOL-USDT__20261129T043058",
+    "strategy": "range_fade_extremes",
+    "category": "range_rtm",
+    "symbol": "SOL/USDT",
+    "timeframe": "15m",
+    "side": "long",
+    "entry_time": "2026-11-29T04:30:58.244039+00:00",
+    "entry_price": 70.29,
+    "stop_loss": 69.97748598544587,
+    "take_profit": 70.41499999999999,
+    "size_usdt": 10.0,
+    "session": "Asia",
+    "status": "open",
+    "exit_time": null,
+    "exit_price": null,
+    "pnl_usdt": null,
+    "pnl_pct": null,
+    "duration_minutes": null,
+    "reason": "خرید از کف رنج"
   }
 ]
