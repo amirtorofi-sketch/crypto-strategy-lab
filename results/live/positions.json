@@ -332029,5 +332029,26 @@
     "pnl_pct": null,
     "duration_minutes": null,
     "reason": "تایید BOS صعودی"
+  },
+  {
+    "id": "smc_equal_highs_lows_grab__BTC-USDT__20261129T171554",
+    "strategy": "smc_equal_highs_lows_grab",
+    "category": "smc",
+    "symbol": "BTC/USDT",
+    "timeframe": "15m",
+    "side": "short",
+    "entry_time": "2026-11-29T17:15:54.733158+00:00",
+    "entry_price": 60125.12,
+    "stop_loss": 60286.20963294519,
+    "take_profit": 59449.82550582226,
+    "size_usdt": 10.0,
+    "session": "New York",
+    "status": "open",
+    "exit_time": null,
+    "exit_price": null,
+    "pnl_usdt": null,
+    "pnl_pct": null,
+    "duration_minutes": null,
+    "reason": "شکار های‌های برابر"
   }
 ]
