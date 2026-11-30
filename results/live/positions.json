@@ -335718,12 +335718,12 @@
     "take_profit": 1614.2980841348583,
     "size_usdt": 10.0,
     "session": "London",
-    "status": "open",
-    "exit_time": null,
-    "exit_price": null,
-    "pnl_usdt": null,
-    "pnl_pct": null,
-    "duration_minutes": null,
+    "status": "loss",
+    "exit_time": "2026-11-30T08:15:54.235572+00:00",
+    "exit_price": 1674.4854610576763,
+    "pnl_usdt": -0.0681,
+    "pnl_pct": -0.6811,
+    "duration_minutes": 14.6,
     "reason": "واکنش به ناحیه عرضه تازه"
   },
   {
@@ -335746,5 +335746,26 @@
     "pnl_pct": null,
     "duration_minutes": null,
     "reason": "شکار لوهای برابر"
+  },
+  {
+    "id": "rtm_supply_demand_zone__ETH-USDT__20261130T081554",
+    "strategy": "rtm_supply_demand_zone",
+    "category": "range_rtm",
+    "symbol": "ETH/USDT",
+    "timeframe": "1h",
+    "side": "short",
+    "entry_time": "2026-11-30T08:15:54.833518+00:00",
+    "entry_price": 1664.48,
+    "stop_loss": 1674.4854610576763,
+    "take_profit": 1614.2980841348583,
+    "size_usdt": 10.0,
+    "session": "London",
+    "status": "open",
+    "exit_time": null,
+    "exit_price": null,
+    "pnl_usdt": null,
+    "pnl_pct": null,
+    "duration_minutes": null,
+    "reason": "واکنش به ناحیه عرضه تازه"
   }
 ]
