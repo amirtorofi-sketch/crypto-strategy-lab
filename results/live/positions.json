@@ -338448,12 +338448,12 @@
     "take_profit": 69.70936669810925,
     "size_usdt": 10.0,
     "session": "New York",
-    "status": "open",
-    "exit_time": null,
-    "exit_price": null,
-    "pnl_usdt": null,
-    "pnl_pct": null,
-    "duration_minutes": null,
+    "status": "loss",
+    "exit_time": "2026-11-30T18:31:13.029380+00:00",
+    "exit_price": 70.8788759962269,
+    "pnl_usdt": -0.0333,
+    "pnl_pct": -0.333,
+    "duration_minutes": 15.2,
     "reason": "ورود در FVG نزولی"
   },
   {
@@ -338476,5 +338476,26 @@
     "pnl_pct": null,
     "duration_minutes": null,
     "reason": "خرید از کف رنج"
+  },
+  {
+    "id": "smc_fvg_fill_entry__SOL-USDT__20261130T183113",
+    "strategy": "smc_fvg_fill_entry",
+    "category": "smc",
+    "symbol": "SOL/USDT",
+    "timeframe": "15m",
+    "side": "short",
+    "entry_time": "2026-11-30T18:31:13.859629+00:00",
+    "entry_price": 70.66,
+    "stop_loss": 70.87659987114988,
+    "take_profit": 69.68833440708441,
+    "size_usdt": 10.0,
+    "session": "New York",
+    "status": "open",
+    "exit_time": null,
+    "exit_price": null,
+    "pnl_usdt": null,
+    "pnl_pct": null,
+    "duration_minutes": null,
+    "reason": "ورود در FVG نزولی"
   }
 ]
