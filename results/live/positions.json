@@ -340275,12 +340275,12 @@
     "take_profit": 3650.742145880577,
     "size_usdt": 10.0,
     "session": "Asia",
-    "status": "open",
-    "exit_time": null,
-    "exit_price": null,
-    "pnl_usdt": null,
-    "pnl_pct": null,
-    "duration_minutes": null,
+    "status": "win",
+    "exit_time": "2026-12-01T09:31:03.851027+00:00",
+    "exit_price": 3650.742145880577,
+    "pnl_usdt": 0.049,
+    "pnl_pct": 0.49,
+    "duration_minutes": 180.0,
     "reason": "ورود از نیمه پایینی ایمبالانس صعودی"
   },
   {
