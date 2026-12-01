@@ -339484,5 +339484,26 @@
     "pnl_pct": null,
     "duration_minutes": null,
     "reason": "واکنش به حمایت افقی"
+  },
+  {
+    "id": "smc_liquidity_sweep_reversal__BTC-USDT__20261201T014551",
+    "strategy": "smc_liquidity_sweep_reversal",
+    "category": "smc",
+    "symbol": "BTC/USDT",
+    "timeframe": "15m",
+    "side": "long",
+    "entry_time": "2026-12-01T01:45:51.475192+00:00",
+    "entry_price": 59446.34,
+    "stop_loss": 59213.09922294849,
+    "take_profit": 60249.75165577266,
+    "size_usdt": 10.0,
+    "session": "Asia",
+    "status": "open",
+    "exit_time": null,
+    "exit_price": null,
+    "pnl_usdt": null,
+    "pnl_pct": null,
+    "duration_minutes": null,
+    "reason": "جمع‌آوری نقدینگی زیر لو + برگشت"
   }
 ]
