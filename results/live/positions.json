@@ -339414,12 +339414,12 @@
     "take_profit": 3619.8050000000003,
     "size_usdt": 10.0,
     "session": "Asia",
-    "status": "open",
-    "exit_time": null,
-    "exit_price": null,
-    "pnl_usdt": null,
-    "pnl_pct": null,
-    "duration_minutes": null,
+    "status": "win",
+    "exit_time": "2026-12-01T01:15:54.204719+00:00",
+    "exit_price": 3619.8050000000003,
+    "pnl_usdt": 0.0292,
+    "pnl_pct": 0.2917,
+    "duration_minutes": 60.1,
     "reason": "خرید از کف رنج"
   },
   {
