@@ -338679,12 +338679,12 @@
     "take_profit": 3590.825537734414,
     "size_usdt": 10.0,
     "session": "New York",
-    "status": "open",
-    "exit_time": null,
-    "exit_price": null,
-    "pnl_usdt": null,
-    "pnl_pct": null,
-    "duration_minutes": null,
+    "status": "win",
+    "exit_time": "2026-12-01T02:01:16.403653+00:00",
+    "exit_price": 3590.825537734414,
+    "pnl_usdt": 0.0829,
+    "pnl_pct": 0.8291,
+    "duration_minutes": 360.0,
     "reason": "شکست پایین inside bar"
   },
   {
