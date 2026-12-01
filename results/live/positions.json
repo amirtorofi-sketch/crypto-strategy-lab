@@ -341682,12 +341682,12 @@
     "take_profit": 1736.8579836417628,
     "size_usdt": 10.0,
     "session": "London-NY Overlap",
-    "status": "open",
-    "exit_time": null,
-    "exit_price": null,
-    "pnl_usdt": null,
-    "pnl_pct": null,
-    "duration_minutes": null,
+    "status": "loss",
+    "exit_time": "2026-12-01T15:15:52.532005+00:00",
+    "exit_price": 1695.5741344238825,
+    "pnl_usdt": -0.0849,
+    "pnl_pct": -0.8493,
+    "duration_minutes": 14.7,
     "reason": "جمع‌آوری نقدینگی زیر لو + برگشت"
   },
   {
@@ -341745,12 +341745,12 @@
     "take_profit": 74.67334991493985,
     "size_usdt": 10.0,
     "session": "London-NY Overlap",
-    "status": "open",
-    "exit_time": null,
-    "exit_price": null,
-    "pnl_usdt": null,
-    "pnl_pct": null,
-    "duration_minutes": null,
+    "status": "loss",
+    "exit_time": "2026-12-01T15:15:53.707410+00:00",
+    "exit_price": 73.08911000567068,
+    "pnl_usdt": -0.0788,
+    "pnl_pct": -0.7876,
+    "duration_minutes": 14.7,
     "reason": "جمع‌آوری نقدینگی زیر لو + برگشت"
   }
 ]
