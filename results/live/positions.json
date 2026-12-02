@@ -344706,12 +344706,12 @@
     "take_profit": 562.6975118396697,
     "size_usdt": 10.0,
     "session": "London",
-    "status": "open",
-    "exit_time": null,
-    "exit_price": null,
-    "pnl_usdt": null,
-    "pnl_pct": null,
-    "duration_minutes": null,
+    "status": "win",
+    "exit_time": "2026-12-02T11:01:12.742698+00:00",
+    "exit_price": 562.6975118396697,
+    "pnl_usdt": 0.1057,
+    "pnl_pct": 1.0572,
+    "duration_minutes": 135.2,
     "reason": "جمع‌آوری نقدینگی بالای های + برگشت"
   },
   {
@@ -344986,5 +344986,26 @@
     "pnl_pct": null,
     "duration_minutes": null,
     "reason": "جمع‌آوری نقدینگی بالای های + برگشت"
+  },
+  {
+    "id": "smc_order_block_retest__PAXG-USDT__20261202T110113",
+    "strategy": "smc_order_block_retest",
+    "category": "smc",
+    "symbol": "PAXG/USDT",
+    "timeframe": "1h",
+    "side": "short",
+    "entry_time": "2026-12-02T11:01:13.806381+00:00",
+    "entry_price": 3625.48,
+    "stop_loss": 3652.5627625165894,
+    "take_profit": 3578.952374834105,
+    "size_usdt": 10.0,
+    "session": "London",
+    "status": "open",
+    "exit_time": null,
+    "exit_price": null,
+    "pnl_usdt": null,
+    "pnl_pct": null,
+    "duration_minutes": null,
+    "reason": "واکنش به بریش Order Block"
   }
 ]
