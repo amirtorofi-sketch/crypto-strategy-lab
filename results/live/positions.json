@@ -343593,12 +343593,12 @@
     "take_profit": 3598.24,
     "size_usdt": 10.0,
     "session": "Asia",
-    "status": "open",
-    "exit_time": null,
-    "exit_price": null,
-    "pnl_usdt": null,
-    "pnl_pct": null,
-    "duration_minutes": null,
+    "status": "loss",
+    "exit_time": "2026-12-02T01:15:54.606781+00:00",
+    "exit_price": 3578.2476185838855,
+    "pnl_usdt": -0.0195,
+    "pnl_pct": -0.1948,
+    "duration_minutes": 30.0,
     "reason": "خرید از کف رنج"
   },
   {
