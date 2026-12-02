@@ -345189,12 +345189,12 @@
     "take_profit": 73.10837568608872,
     "size_usdt": 10.0,
     "session": "London-NY Overlap",
-    "status": "open",
-    "exit_time": null,
-    "exit_price": null,
-    "pnl_usdt": null,
-    "pnl_pct": null,
-    "duration_minutes": null,
+    "status": "loss",
+    "exit_time": "2026-12-02T12:46:00.434429+00:00",
+    "exit_price": 72.36099491766934,
+    "pnl_usdt": -0.0203,
+    "pnl_pct": -0.2029,
+    "duration_minutes": 14.8,
     "reason": "ورود در FVG صعودی"
   },
   {
@@ -345210,12 +345210,12 @@
     "take_profit": 73.02670054887098,
     "size_usdt": 10.0,
     "session": "London-NY Overlap",
-    "status": "open",
-    "exit_time": null,
-    "exit_price": null,
-    "pnl_usdt": null,
-    "pnl_pct": null,
-    "duration_minutes": null,
+    "status": "loss",
+    "exit_time": "2026-12-02T12:46:00.434462+00:00",
+    "exit_price": 72.36099491766934,
+    "pnl_usdt": -0.0203,
+    "pnl_pct": -0.2029,
+    "duration_minutes": 14.8,
     "reason": "ورود از نیمه پایینی ایمبالانس صعودی"
   }
 ]
