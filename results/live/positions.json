@@ -344286,12 +344286,12 @@
     "take_profit": 3578.1009975830416,
     "size_usdt": 10.0,
     "session": "Asia",
-    "status": "open",
-    "exit_time": null,
-    "exit_price": null,
-    "pnl_usdt": null,
-    "pnl_pct": null,
-    "duration_minutes": null,
+    "status": "loss",
+    "exit_time": "2026-12-02T06:30:57.297557+00:00",
+    "exit_price": 3602.0338802900346,
+    "pnl_usdt": -0.0156,
+    "pnl_pct": -0.156,
+    "duration_minutes": 29.8,
     "reason": "ورود در FVG نزولی"
   }
 ]
