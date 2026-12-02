@@ -347751,12 +347751,12 @@
     "take_profit": 72.305,
     "size_usdt": 10.0,
     "session": "New York",
-    "status": "open",
-    "exit_time": null,
-    "exit_price": null,
-    "pnl_usdt": null,
-    "pnl_pct": null,
-    "duration_minutes": null,
+    "status": "win",
+    "exit_time": "2026-12-02T21:15:54.095538+00:00",
+    "exit_price": 72.305,
+    "pnl_usdt": 0.0381,
+    "pnl_pct": 0.3812,
+    "duration_minutes": 104.7,
     "reason": "فروش از سقف رنج"
   },
   {
