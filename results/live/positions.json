@@ -348451,5 +348451,26 @@
     "pnl_pct": null,
     "duration_minutes": null,
     "reason": "واکنش به ناحیه تقاضای تازه"
+  },
+  {
+    "id": "classic_bollinger_mean_reversion__BTC-USDT__20261202T230107",
+    "strategy": "classic_bollinger_mean_reversion",
+    "category": "classic",
+    "symbol": "BTC/USDT",
+    "timeframe": "1h",
+    "side": "long",
+    "entry_time": "2026-12-02T23:01:07.848514+00:00",
+    "entry_price": 59208.87,
+    "stop_loss": 58901.302643277806,
+    "take_profit": 59761.532999999996,
+    "size_usdt": 10.0,
+    "session": "Off-hours",
+    "status": "open",
+    "exit_time": null,
+    "exit_price": null,
+    "pnl_usdt": null,
+    "pnl_pct": null,
+    "duration_minutes": null,
+    "reason": "برگشت از باند پایین بولینگر"
   }
 ]
