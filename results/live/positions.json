@@ -354429,12 +354429,12 @@
     "take_profit": 3738.835,
     "size_usdt": 10.0,
     "session": "Off-hours",
-    "status": "open",
-    "exit_time": null,
-    "exit_price": null,
-    "pnl_usdt": null,
-    "pnl_pct": null,
-    "duration_minutes": null,
+    "status": "loss",
+    "exit_time": "2026-12-03T23:45:58.434331+00:00",
+    "exit_price": 3714.2833297265133,
+    "pnl_usdt": -0.02,
+    "pnl_pct": -0.2001,
+    "duration_minutes": 120.0,
     "reason": "خرید از کف رنج"
   },
   {
@@ -354646,5 +354646,26 @@
     "pnl_pct": -0.4086,
     "duration_minutes": 14.6,
     "reason": "ورود از نیمه پایینی ایمبالانس صعودی"
+  },
+  {
+    "id": "range_fade_extremes__PAXG-USDT__20261203T234559",
+    "strategy": "range_fade_extremes",
+    "category": "range_rtm",
+    "symbol": "PAXG/USDT",
+    "timeframe": "15m",
+    "side": "long",
+    "entry_time": "2026-12-03T23:45:59.001754+00:00",
+    "entry_price": 3715.53,
+    "stop_loss": 3710.535732511273,
+    "take_profit": 3732.8,
+    "size_usdt": 10.0,
+    "session": "Off-hours",
+    "status": "open",
+    "exit_time": null,
+    "exit_price": null,
+    "pnl_usdt": null,
+    "pnl_pct": null,
+    "duration_minutes": null,
+    "reason": "خرید از کف رنج"
   }
 ]
