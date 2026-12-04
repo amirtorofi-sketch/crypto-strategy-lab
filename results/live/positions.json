@@ -355710,12 +355710,12 @@
     "take_profit": 50531.9085627371,
     "size_usdt": 10.0,
     "session": "Asia",
-    "status": "open",
-    "exit_time": null,
-    "exit_price": null,
-    "pnl_usdt": null,
-    "pnl_pct": null,
-    "duration_minutes": null,
+    "status": "loss",
+    "exit_time": "2026-12-04T06:15:49.213030+00:00",
+    "exit_price": 52000.40577247155,
+    "pnl_usdt": -0.0534,
+    "pnl_pct": -0.5337,
+    "duration_minutes": 44.9,
     "reason": "ورود در FVG نزولی"
   },
   {
