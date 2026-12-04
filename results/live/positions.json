@@ -356473,5 +356473,26 @@
     "pnl_pct": null,
     "duration_minutes": null,
     "reason": "ورود در FVG نزولی"
+  },
+  {
+    "id": "smc_choch_reversal__ETH-USDT__20261204T100105",
+    "strategy": "smc_choch_reversal",
+    "category": "smc",
+    "symbol": "ETH/USDT",
+    "timeframe": "1h",
+    "side": "short",
+    "entry_time": "2026-12-04T10:01:05.971387+00:00",
+    "entry_price": 1547.17,
+    "stop_loss": 1602.6608620538811,
+    "take_profit": 1436.188275892238,
+    "size_usdt": 10.0,
+    "session": "London",
+    "status": "open",
+    "exit_time": null,
+    "exit_price": null,
+    "pnl_usdt": null,
+    "pnl_pct": null,
+    "duration_minutes": null,
+    "reason": "CHoCH نزولی - برگشت روند"
   }
 ]
