@@ -356592,12 +356592,12 @@
     "take_profit": 52775.67653694564,
     "size_usdt": 10.0,
     "session": "London",
-    "status": "open",
-    "exit_time": null,
-    "exit_price": null,
-    "pnl_usdt": null,
-    "pnl_pct": null,
-    "duration_minutes": null,
+    "status": "loss",
+    "exit_time": "2026-12-04T17:31:09.559677+00:00",
+    "exit_price": 50454.90641556652,
+    "pnl_usdt": -0.1649,
+    "pnl_pct": -1.6491,
+    "duration_minutes": 390.0,
     "reason": "ورود در FVG صعودی"
   },
   {
@@ -358300,5 +358300,26 @@
     "pnl_pct": null,
     "duration_minutes": null,
     "reason": "CHoCH صعودی - برگشت روند"
+  },
+  {
+    "id": "range_fade_extremes__BTC-USDT__20261204T173110",
+    "strategy": "range_fade_extremes",
+    "category": "range_rtm",
+    "symbol": "BTC/USDT",
+    "timeframe": "15m",
+    "side": "long",
+    "entry_time": "2026-12-04T17:31:10.183113+00:00",
+    "entry_price": 50554.06,
+    "stop_loss": 50118.90892991002,
+    "take_profit": 51571.475,
+    "size_usdt": 10.0,
+    "session": "New York",
+    "status": "open",
+    "exit_time": null,
+    "exit_price": null,
+    "pnl_usdt": null,
+    "pnl_pct": null,
+    "duration_minutes": null,
+    "reason": "خرید از کف رنج"
   }
 ]
