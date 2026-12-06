@@ -368289,12 +368289,33 @@
     "take_profit": 1470.54169921911,
     "size_usdt": 10.0,
     "session": "New York",
+    "status": "loss",
+    "exit_time": "2026-12-06T18:31:09.208645+00:00",
+    "exit_price": 1437.5892451171335,
+    "pnl_usdt": -0.053,
+    "pnl_pct": -0.5302,
+    "duration_minutes": 15.3,
+    "reason": "ورود از نیمه پایینی ایمبالانس صعودی"
+  },
+  {
+    "id": "smc_fvg_fill_entry__PAXG-USDT__20261206T183111",
+    "strategy": "smc_fvg_fill_entry",
+    "category": "smc",
+    "symbol": "PAXG/USDT",
+    "timeframe": "15m",
+    "side": "long",
+    "entry_time": "2026-12-06T18:31:11.937091+00:00",
+    "entry_price": 3770.33,
+    "stop_loss": 3767.9994698836294,
+    "take_profit": 3776.417750969754,
+    "size_usdt": 10.0,
+    "session": "New York",
     "status": "open",
     "exit_time": null,
     "exit_price": null,
     "pnl_usdt": null,
     "pnl_pct": null,
     "duration_minutes": null,
-    "reason": "ورود از نیمه پایینی ایمبالانس صعودی"
+    "reason": "ورود در FVG صعودی"
   }
 ]
