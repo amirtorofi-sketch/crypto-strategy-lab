@@ -366882,12 +366882,12 @@
     "take_profit": 3766.15,
     "size_usdt": 10.0,
     "session": "London",
-    "status": "open",
-    "exit_time": null,
-    "exit_price": null,
-    "pnl_usdt": null,
-    "pnl_pct": null,
-    "duration_minutes": null,
+    "status": "win",
+    "exit_time": "2026-12-06T16:15:53.939766+00:00",
+    "exit_price": 3766.15,
+    "pnl_usdt": 0.0089,
+    "pnl_pct": 0.0886,
+    "duration_minutes": 420.0,
     "reason": "شکست بالای رنج افتتاحیه لندن"
   },
   {
