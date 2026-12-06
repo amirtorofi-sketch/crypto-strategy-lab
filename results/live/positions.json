@@ -366840,12 +366840,12 @@
     "take_profit": 1365.6561051394515,
     "size_usdt": 10.0,
     "session": "London",
-    "status": "open",
-    "exit_time": null,
-    "exit_price": null,
-    "pnl_usdt": null,
-    "pnl_pct": null,
-    "duration_minutes": null,
+    "status": "loss",
+    "exit_time": "2026-12-06T10:15:49.329693+00:00",
+    "exit_price": 1415.8489263240367,
+    "pnl_usdt": -0.1343,
+    "pnl_pct": -1.343,
+    "duration_minutes": 120.0,
     "reason": "جمع‌آوری نقدینگی بالای های + برگشت"
   },
   {
@@ -367057,5 +367057,26 @@
     "pnl_pct": null,
     "duration_minutes": null,
     "reason": "شکست بالای رنج افتتاحیه لندن"
+  },
+  {
+    "id": "smc_liquidity_sweep_reversal__ETH-USDT__20261206T101549",
+    "strategy": "smc_liquidity_sweep_reversal",
+    "category": "smc",
+    "symbol": "ETH/USDT",
+    "timeframe": "15m",
+    "side": "short",
+    "entry_time": "2026-12-06T10:15:49.912897+00:00",
+    "entry_price": 1410.25,
+    "stop_loss": 1418.779465992724,
+    "take_profit": 1379.508010109141,
+    "size_usdt": 10.0,
+    "session": "London",
+    "status": "open",
+    "exit_time": null,
+    "exit_price": null,
+    "pnl_usdt": null,
+    "pnl_pct": null,
+    "duration_minutes": null,
+    "reason": "جمع‌آوری نقدینگی بالای های + برگشت"
   }
 ]
