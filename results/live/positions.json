@@ -368331,12 +368331,12 @@
     "take_profit": 1469.237685964023,
     "size_usdt": 10.0,
     "session": "New York",
-    "status": "open",
-    "exit_time": null,
-    "exit_price": null,
-    "pnl_usdt": null,
-    "pnl_pct": null,
-    "duration_minutes": null,
+    "status": "loss",
+    "exit_time": "2026-12-06T19:30:58.309416+00:00",
+    "exit_price": 1437.7848471053965,
+    "pnl_usdt": -0.0535,
+    "pnl_pct": -0.5345,
+    "duration_minutes": 30.0,
     "reason": "ورود از نیمه پایینی ایمبالانس صعودی"
   },
   {
