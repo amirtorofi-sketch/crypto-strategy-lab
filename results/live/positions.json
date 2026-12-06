@@ -368457,12 +368457,12 @@
     "take_profit": 1505.38938133035,
     "size_usdt": 10.0,
     "session": "New York",
-    "status": "open",
-    "exit_time": null,
-    "exit_price": null,
-    "pnl_usdt": null,
-    "pnl_pct": null,
-    "duration_minutes": null,
+    "status": "loss",
+    "exit_time": "2026-12-06T20:31:08.246070+00:00",
+    "exit_price": 1436.37,
+    "pnl_usdt": -0.1069,
+    "pnl_pct": -1.0692,
+    "duration_minutes": 15.3,
     "reason": "شکست بالای inside bar"
   },
   {
@@ -368478,12 +368478,33 @@
     "take_profit": 3780.5308565558944,
     "size_usdt": 10.0,
     "session": "New York",
+    "status": "loss",
+    "exit_time": "2026-12-06T20:31:12.009994+00:00",
+    "exit_price": 3771.2494972132927,
+    "pnl_usdt": -0.0116,
+    "pnl_pct": -0.1161,
+    "duration_minutes": 15.4,
+    "reason": "ورود در FVG صعودی"
+  },
+  {
+    "id": "pa_inside_bar_breakout__ETH-USDT__20261206T203108",
+    "strategy": "pa_inside_bar_breakout",
+    "category": "price_action",
+    "symbol": "ETH/USDT",
+    "timeframe": "1h",
+    "side": "long",
+    "entry_time": "2026-12-06T20:31:08.611962+00:00",
+    "entry_price": 1450.72,
+    "stop_loss": 1436.37,
+    "take_profit": 1505.38938133035,
+    "size_usdt": 10.0,
+    "session": "New York",
     "status": "open",
     "exit_time": null,
     "exit_price": null,
     "pnl_usdt": null,
     "pnl_pct": null,
     "duration_minutes": null,
-    "reason": "ورود در FVG صعودی"
+    "reason": "شکست بالای inside bar"
   }
 ]
