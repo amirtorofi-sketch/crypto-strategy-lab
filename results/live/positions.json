@@ -370431,12 +370431,12 @@
     "take_profit": 456.12744428345724,
     "size_usdt": 10.0,
     "session": "London",
-    "status": "open",
-    "exit_time": null,
-    "exit_price": null,
-    "pnl_usdt": null,
-    "pnl_pct": null,
-    "duration_minutes": null,
+    "status": "win",
+    "exit_time": "2026-12-07T11:31:06.572517+00:00",
+    "exit_price": 456.12744428345724,
+    "pnl_usdt": 0.1634,
+    "pnl_pct": 1.6336,
+    "duration_minutes": 105.1,
     "reason": "جمع‌آوری نقدینگی بالای های + برگشت"
   },
   {
