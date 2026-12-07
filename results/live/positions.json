@@ -370599,12 +370599,12 @@
     "take_profit": 47086.985928039416,
     "size_usdt": 10.0,
     "session": "London",
-    "status": "open",
-    "exit_time": null,
-    "exit_price": null,
-    "pnl_usdt": null,
-    "pnl_pct": null,
-    "duration_minutes": null,
+    "status": "win",
+    "exit_time": "2026-12-07T12:45:55.225108+00:00",
+    "exit_price": 47086.985928039416,
+    "pnl_usdt": 0.1455,
+    "pnl_pct": 1.4554,
+    "duration_minutes": 60.1,
     "reason": "ورود در FVG نزولی"
   },
   {
