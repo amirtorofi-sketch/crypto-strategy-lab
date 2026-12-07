@@ -370543,5 +370543,26 @@
     "pnl_pct": null,
     "duration_minutes": null,
     "reason": "جمع‌آوری نقدینگی بالای های + برگشت"
+  },
+  {
+    "id": "classic_rsi_reversal_30_70__ETH-USDT__20261207T110111",
+    "strategy": "classic_rsi_reversal_30_70",
+    "category": "classic",
+    "symbol": "ETH/USDT",
+    "timeframe": "1h",
+    "side": "short",
+    "entry_time": "2026-12-07T11:01:11.970496+00:00",
+    "entry_price": 1483.99,
+    "stop_loss": 1516.521726950081,
+    "take_profit": 1418.9265460998377,
+    "size_usdt": 10.0,
+    "session": "London",
+    "status": "open",
+    "exit_time": null,
+    "exit_price": null,
+    "pnl_usdt": null,
+    "pnl_pct": null,
+    "duration_minutes": null,
+    "reason": "خروج RSI از اشباع خرید"
   }
 ]
