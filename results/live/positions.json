@@ -370564,5 +370564,26 @@
     "pnl_pct": null,
     "duration_minutes": null,
     "reason": "خروج RSI از اشباع خرید"
+  },
+  {
+    "id": "smc_equal_highs_lows_grab__ETH-USDT__20261207T111553",
+    "strategy": "smc_equal_highs_lows_grab",
+    "category": "smc",
+    "symbol": "ETH/USDT",
+    "timeframe": "15m",
+    "side": "long",
+    "entry_time": "2026-12-07T11:15:53.301794+00:00",
+    "entry_price": 1482.1,
+    "stop_loss": 1476.6256328471823,
+    "take_profit": 1509.465507292267,
+    "size_usdt": 10.0,
+    "session": "London",
+    "status": "open",
+    "exit_time": null,
+    "exit_price": null,
+    "pnl_usdt": null,
+    "pnl_pct": null,
+    "duration_minutes": null,
+    "reason": "شکار لوهای برابر"
   }
 ]
