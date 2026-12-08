@@ -374925,12 +374925,12 @@
     "take_profit": 1440.835,
     "size_usdt": 10.0,
     "session": "London-NY Overlap",
-    "status": "open",
-    "exit_time": null,
-    "exit_price": null,
-    "pnl_usdt": null,
-    "pnl_pct": null,
-    "duration_minutes": null,
+    "status": "loss",
+    "exit_time": "2026-12-08T16:15:56.948123+00:00",
+    "exit_price": 1410.2793248906814,
+    "pnl_usdt": -0.0536,
+    "pnl_pct": -0.536,
+    "duration_minutes": 74.6,
     "reason": "خرید از کف رنج"
   },
   {
