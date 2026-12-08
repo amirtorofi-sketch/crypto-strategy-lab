@@ -371397,12 +371397,12 @@
     "take_profit": 458.784,
     "size_usdt": 10.0,
     "session": "New York",
-    "status": "open",
-    "exit_time": null,
-    "exit_price": null,
-    "pnl_usdt": null,
-    "pnl_pct": null,
-    "duration_minutes": null,
+    "status": "loss",
+    "exit_time": "2026-12-08T02:01:15.536207+00:00",
+    "exit_price": 445.9022318959717,
+    "pnl_usdt": -0.182,
+    "pnl_pct": -1.8204,
+    "duration_minutes": 599.9,
     "reason": "برگشت از باند پایین بولینگر"
   },
   {
