@@ -375177,12 +375177,33 @@
     "take_profit": 3738.7009671909627,
     "size_usdt": 10.0,
     "session": "New York",
+    "status": "loss",
+    "exit_time": "2026-12-08T17:31:07.148842+00:00",
+    "exit_price": 3758.8153549213557,
+    "pnl_usdt": -0.016,
+    "pnl_pct": -0.16,
+    "duration_minutes": 15.3,
+    "reason": "ورود از نیمه بالایی ایمبالانس نزولی"
+  },
+  {
+    "id": "smc_fvg_fill_entry__BNB-USDT__20261208T173105",
+    "strategy": "smc_fvg_fill_entry",
+    "category": "smc",
+    "symbol": "BNB/USDT",
+    "timeframe": "15m",
+    "side": "short",
+    "entry_time": "2026-12-08T17:31:05.336548+00:00",
+    "entry_price": 442.06,
+    "stop_loss": 444.6871672573833,
+    "take_profit": 436.33360618847234,
+    "size_usdt": 10.0,
+    "session": "New York",
     "status": "open",
     "exit_time": null,
     "exit_price": null,
     "pnl_usdt": null,
     "pnl_pct": null,
     "duration_minutes": null,
-    "reason": "ورود از نیمه بالایی ایمبالانس نزولی"
+    "reason": "ورود در FVG نزولی"
   }
 ]
