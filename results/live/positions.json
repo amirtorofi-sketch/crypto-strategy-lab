@@ -377361,12 +377361,12 @@
     "take_profit": 3807.464511664977,
     "size_usdt": 10.0,
     "session": "Asia",
-    "status": "open",
-    "exit_time": null,
-    "exit_price": null,
-    "pnl_usdt": null,
-    "pnl_pct": null,
-    "duration_minutes": null,
+    "status": "loss",
+    "exit_time": "2026-12-09T06:01:12.037888+00:00",
+    "exit_price": 3738.7727441675115,
+    "pnl_usdt": -0.0689,
+    "pnl_pct": -0.6887,
+    "duration_minutes": 60.0,
     "reason": "کراس صعودی MACD"
   },
   {
