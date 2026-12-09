@@ -380448,12 +380448,12 @@
     "take_profit": 3850.6263952939466,
     "size_usdt": 10.0,
     "session": "Off-hours",
-    "status": "open",
-    "exit_time": null,
-    "exit_price": null,
-    "pnl_usdt": null,
-    "pnl_pct": null,
-    "duration_minutes": null,
+    "status": "loss",
+    "exit_time": "2026-12-09T23:15:53.672869+00:00",
+    "exit_price": 3798.2564325647263,
+    "pnl_usdt": -0.0288,
+    "pnl_pct": -0.2882,
+    "duration_minutes": 30.0,
     "reason": "ورود در FVG صعودی"
   },
   {
@@ -380553,12 +380553,12 @@
     "take_profit": 3841.631658049607,
     "size_usdt": 10.0,
     "session": "Off-hours",
-    "status": "open",
-    "exit_time": null,
-    "exit_price": null,
-    "pnl_usdt": null,
-    "pnl_pct": null,
-    "duration_minutes": null,
+    "status": "loss",
+    "exit_time": "2026-12-09T23:15:53.672894+00:00",
+    "exit_price": 3798.5197512925592,
+    "pnl_usdt": -0.0217,
+    "pnl_pct": -0.217,
+    "duration_minutes": 14.7,
     "reason": "ورود از نیمه پایینی ایمبالانس صعودی"
   }
 ]
