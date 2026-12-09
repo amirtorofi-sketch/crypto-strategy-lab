@@ -377368,5 +377368,26 @@
     "pnl_pct": null,
     "duration_minutes": null,
     "reason": "کراس صعودی MACD"
+  },
+  {
+    "id": "range_fade_extremes__BTC-USDT__20261209T054551",
+    "strategy": "range_fade_extremes",
+    "category": "range_rtm",
+    "symbol": "BTC/USDT",
+    "timeframe": "15m",
+    "side": "short",
+    "entry_time": "2026-12-09T05:45:51.236293+00:00",
+    "entry_price": 47649.01,
+    "stop_loss": 47942.07909412289,
+    "take_profit": 47334.81,
+    "size_usdt": 10.0,
+    "session": "Asia",
+    "status": "open",
+    "exit_time": null,
+    "exit_price": null,
+    "pnl_usdt": null,
+    "pnl_pct": null,
+    "duration_minutes": null,
+    "reason": "فروش از سقف رنج"
   }
 ]
