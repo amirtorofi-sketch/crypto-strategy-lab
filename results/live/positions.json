@@ -382170,12 +382170,12 @@
     "take_profit": 452.9205532023018,
     "size_usdt": 10.0,
     "session": "London",
-    "status": "open",
-    "exit_time": null,
-    "exit_price": null,
-    "pnl_usdt": null,
-    "pnl_pct": null,
-    "duration_minutes": null,
+    "status": "loss",
+    "exit_time": "2026-12-10T08:30:58.796795+00:00",
+    "exit_price": 446.88596311984656,
+    "pnl_usdt": -0.0208,
+    "pnl_pct": -0.2083,
+    "duration_minutes": 14.9,
     "reason": "جمع‌آوری نقدینگی زیر لو + برگشت"
   },
   {
@@ -382219,5 +382219,26 @@
     "pnl_pct": null,
     "duration_minutes": null,
     "reason": "شکست پایین رنج افتتاحیه لندن"
+  },
+  {
+    "id": "smc_liquidity_sweep_reversal__BNB-USDT__20261210T083059",
+    "strategy": "smc_liquidity_sweep_reversal",
+    "category": "smc",
+    "symbol": "BNB/USDT",
+    "timeframe": "15m",
+    "side": "long",
+    "entry_time": "2026-12-10T08:30:59.298944+00:00",
+    "entry_price": 448.02,
+    "stop_loss": 446.3013889590654,
+    "take_profit": 453.5491656140193,
+    "size_usdt": 10.0,
+    "session": "London",
+    "status": "open",
+    "exit_time": null,
+    "exit_price": null,
+    "pnl_usdt": null,
+    "pnl_pct": null,
+    "duration_minutes": null,
+    "reason": "جمع‌آوری نقدینگی زیر لو + برگشت"
   }
 ]
