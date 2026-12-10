@@ -382212,12 +382212,12 @@
     "take_profit": 3702.1099999999997,
     "size_usdt": 10.0,
     "session": "London",
-    "status": "open",
-    "exit_time": null,
-    "exit_price": null,
-    "pnl_usdt": null,
-    "pnl_pct": null,
-    "duration_minutes": null,
+    "status": "loss",
+    "exit_time": "2026-12-10T11:31:06.705748+00:00",
+    "exit_price": 3762.26,
+    "pnl_usdt": -0.0687,
+    "pnl_pct": -0.6873,
+    "duration_minutes": 194.9,
     "reason": "شکست پایین رنج افتتاحیه لندن"
   },
   {
