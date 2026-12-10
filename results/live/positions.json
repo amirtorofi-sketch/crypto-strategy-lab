@@ -384354,12 +384354,12 @@
     "take_profit": 3692.9911799022175,
     "size_usdt": 10.0,
     "session": "Off-hours",
-    "status": "open",
-    "exit_time": null,
-    "exit_price": null,
-    "pnl_usdt": null,
-    "pnl_pct": null,
-    "duration_minutes": null,
+    "status": "loss",
+    "exit_time": "2026-12-10T23:45:48.222998+00:00",
+    "exit_price": 3666.5332546731856,
+    "pnl_usdt": -0.0173,
+    "pnl_pct": -0.1728,
+    "duration_minutes": 14.7,
     "reason": "جمع‌آوری نقدینگی زیر لو + برگشت"
   },
   {
@@ -384375,12 +384375,12 @@
     "take_profit": 3692.9911799022175,
     "size_usdt": 10.0,
     "session": "Off-hours",
-    "status": "open",
-    "exit_time": null,
-    "exit_price": null,
-    "pnl_usdt": null,
-    "pnl_pct": null,
-    "duration_minutes": null,
+    "status": "loss",
+    "exit_time": "2026-12-10T23:45:48.223023+00:00",
+    "exit_price": 3666.5332546731856,
+    "pnl_usdt": -0.0173,
+    "pnl_pct": -0.1728,
+    "duration_minutes": 14.7,
     "reason": "شکار لوهای برابر"
   }
 ]
