@@ -380133,12 +380133,12 @@
     "take_profit": 3761.71,
     "size_usdt": 10.0,
     "session": "Off-hours",
-    "status": "open",
-    "exit_time": null,
-    "exit_price": null,
-    "pnl_usdt": null,
-    "pnl_pct": null,
-    "duration_minutes": null,
+    "status": "win",
+    "exit_time": "2026-12-10T01:31:07.047382+00:00",
+    "exit_price": 3761.71,
+    "pnl_usdt": 0.1563,
+    "pnl_pct": 1.5633,
+    "duration_minutes": 269.8,
     "reason": "فروش از سقف رنج"
   },
   {
