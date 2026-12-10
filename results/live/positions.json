@@ -383808,12 +383808,12 @@
     "take_profit": 1444.1516879941726,
     "size_usdt": 10.0,
     "session": "New York",
-    "status": "open",
-    "exit_time": null,
-    "exit_price": null,
-    "pnl_usdt": null,
-    "pnl_pct": null,
-    "duration_minutes": null,
+    "status": "loss",
+    "exit_time": "2026-12-10T18:31:14.253991+00:00",
+    "exit_price": 1471.7921974406993,
+    "pnl_usdt": -0.0378,
+    "pnl_pct": -0.378,
+    "duration_minutes": 15.3,
     "reason": "ورود در FVG نزولی"
   }
 ]
