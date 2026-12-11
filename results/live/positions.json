@@ -385285,5 +385285,26 @@
     "pnl_pct": null,
     "duration_minutes": null,
     "reason": "ورود در FVG صعودی"
+  },
+  {
+    "id": "smc_order_block_retest__ETH-USDT__20261211T050111",
+    "strategy": "smc_order_block_retest",
+    "category": "smc",
+    "symbol": "ETH/USDT",
+    "timeframe": "1h",
+    "side": "long",
+    "entry_time": "2026-12-11T05:01:11.382583+00:00",
+    "entry_price": 1451.89,
+    "stop_loss": 1441.3506157347338,
+    "take_profit": 1501.8838426526625,
+    "size_usdt": 10.0,
+    "session": "Asia",
+    "status": "open",
+    "exit_time": null,
+    "exit_price": null,
+    "pnl_usdt": null,
+    "pnl_pct": null,
+    "duration_minutes": null,
+    "reason": "واکنش به بولیش Order Block"
   }
 ]
